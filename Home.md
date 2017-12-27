@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false">
+        <bitmap android:src="@android:drawable/ic_menu_delete" android:alpha="180"/>
+    </item>
+    <item android:state_enabled="true">
+        <bitmap android:src="@android:drawable/ic_menu_delete" />
+    </item>
+</selector>
